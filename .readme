@@ -1,0 +1,3 @@
+# DATA ASSOCIATION
+ Data Association mai ek model ko dusre model se jod dena id ke through, so that both the model can
+ exchange data between them
